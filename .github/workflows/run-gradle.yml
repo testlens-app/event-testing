@@ -18,7 +18,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 25.0.5+100000002.0.LTS
-      - uses: gradle/actions/setup-gradle@9de80aa3c95575db3e2f0b073e31fbed0151b9b6 # v6.5.0
+      - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
         with:
           cache-read-only: false
       - uses: testlens-app/setup-testlens@cb5c34d01e24beb5433c52f7765cf5e0fe494f64 # main
