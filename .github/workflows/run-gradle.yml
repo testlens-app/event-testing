@@ -21,7 +21,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
         with:
           cache-read-only: false
-      - uses: testlens-app/setup-testlens@cb5c34d01e24beb5433c52f7765cf5e0fe494f64 # main
+      - uses: testlens-app/setup-testlens@95f7c5c79ede004c6aa59533708b9898aab0eefb # main
         if: vars.TESTLENS_TOKEN_URL != ''
         with:
           use-oidc: true
